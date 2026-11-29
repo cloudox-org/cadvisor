@@ -3,9 +3,9 @@
 %global group root
 
 Name: cadvisor
-Version: 0.60.6
+Version: 0.61.1
 Release: 1%{?dist}
-Summary: cAdvisor exposes container metrics
+Summary: Container resource usage and performance metrics exporter
 License: ASL 2.0
 URL:     https://github.com/google/cadvisor
 
@@ -50,9 +50,19 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Tue Sep 22 2026 Ivan Garcia
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.61.1-1
+- Update to 0.61.1
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- 0.61.1: build: Install libipmctl5 from bookworm in the bootstrap image #3965
+- 0.61.1: sysinfo: Report L2 caches shared by several cores #3954
+- 0.61.1: sysinfo: Count the threads of all cores for the node cache check #3955
+- 0.61.1: deps: Bump github.com/opencontainers/cgroups to v0.1.1 #3968
+- 0.61.0: build(deps): Bump the go_modules group across 3 directories #3929
+- 0.61.0: Exclude monotonic memory counters from StatsEq comparison #3944
+- Fix spec typos and normalize summary/changelog
+* Tue Sep 22 2026 Ivan Garcia <igarcia@cloudox.org> - 0.60.6-1
 - Bump version to 0.60.6
-* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.60.5
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.60.5-1
 - Initial packaging for the 0.60.5 branch
-* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.56.2
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.56.2-1
 - Initial packaging for the 0.56.2 branch

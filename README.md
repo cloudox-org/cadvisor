@@ -1,8 +1,8 @@
-# Cadvisor
+# cAdvisor
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/cadvisor/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/cadvisor/actions/workflows/rpm-build.yml)
 
-Cadvisor RPM builds for EL8,EL9 and EL10
+cAdvisor RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 
